@@ -1,0 +1,19 @@
+estructura de la base de datos en MyAdmin
+
+create database mascotaapp
+
+create table datos_mascota (
+id int auto_increment primary key,
+nombre varchar(10),
+especie varchar(10),
+edad int,
+peso float,
+id_usuario int)				
+
+create table registro (
+id_usuario int auto_increment primary key,
+nombre varchar(100),
+correo varchar(100),
+contraseña varchar(255))	
+
+															

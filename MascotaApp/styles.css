@@ -1,0 +1,276 @@
+* {
+     box-sizing: border-box;
+     padding: 0;
+     margin: 0;
+}
+
+nav {
+    width: 100%;
+    height: 50px;
+    background-color: #008b8b;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor-bienvenido {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: start;
+}
+
+.contenedor-ajustes {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: end;
+}
+
+.usuario {
+    margin-left: 50px;
+    margin-top: 12.5px;
+    font-family: sans-serif;
+}
+
+.ajustes {
+    margin-right: 10px;
+    margin-top: 12.5px;
+    font-family: sans-serif;
+    text-decoration: none;
+    cursor: pointer;
+    color: #000;
+}
+
+.ajustes:hover {
+    color: #800080;
+}
+
+.titulo {
+    position: absolute;
+    margin-top: 50px;
+    font-family: sans-serif;
+}
+
+.contenedor-input-datos {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+form {
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 150px;
+}
+
+input {
+    width: 100%;
+    height: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 5px;
+    border: solid 1px #000;
+}
+
+.btn-guardar-datos {
+    width: 100%;
+    height: 30px;
+    cursor: pointer;
+    background-color: #008b8b;
+    border-radius: 5px;
+    border: none;
+    color: #fff;
+}
+
+.btn-guardar-datos:hover {
+    background-color: #fff;
+    color: #008b8b;
+    border: solid 1px #008b8b;;
+}
+
+
+@media screen and (min-width : 600px) and (max-width : 700px) {
+    .contenedor-input-datos {
+        margin-top: -25px;
+    }
+
+    form {
+        margin-top: 125px;
+    }
+
+    input {
+        width: 250px;
+    }
+
+    .btn-guardar-datos {
+        width: 250px;
+    }
+
+    .usuario {
+        font-size: 22.5px;
+        margin-top: 15px;
+    }
+
+    .ajustes {
+        font-size: 22.5px;
+        margin-top: 15px;
+    }
+}
+
+@media screen and (min-width : 504px) and (max-width : 599px) {
+    .contenedor-input-datos {
+        margin-top: -25px;
+    }
+
+    form {
+        margin-top: 125px;
+    }
+
+    input {
+        width: 250px;
+    }
+
+    .btn-guardar-datos {
+        width: 250px;
+    }
+
+    .usuario {
+        font-size: 20px;
+        margin-top: 15px;
+        margin-left: 20px;
+    }
+
+    .ajustes {
+        font-size: 20px;
+        margin-top: 15px;
+    }
+}
+
+@media screen and (min-width : 450px) and (max-width : 503px) {
+    nav {
+        height: 40px;
+    }
+
+    .usuario {
+        font-size: 17.5px;
+        margin-top: 12px;
+        margin-left: 25px;
+    }
+
+    .ajustes {
+        font-size: 17.5px;
+        margin-top: 12px;
+    }
+
+    .contenedor-input-datos {
+        margin-top: -25px;
+    }
+
+    form {
+        margin-top: 125px;
+    }
+}
+
+@media screen and (min-width : 400px) and (max-width : 449px) {
+    nav {
+        height: 35px;
+    }
+
+    .usuario {
+        font-size: 15px;
+        margin-top: 10px;
+        margin-left: 25px;
+    }
+
+    .ajustes {
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    .contenedor-input-datos {
+        margin-top: -25px;
+    }
+
+    form {
+        margin-top: 125px;
+    }
+}
+
+@media screen and (min-width : 325px) and (max-width : 399px) {
+    nav {
+        height: 30px;
+    }
+
+    .usuario {
+        font-size: 12.5px;
+        margin-top: 8.5px;
+        margin-left: 20px;
+    }
+
+    .ajustes {
+        font-size: 12.5px;
+        margin-top: 8.5px;
+    }
+
+    .contenedor-input-datos {
+        margin-top: -25px;
+    }
+
+    form {
+        margin-top: 100px;
+    }
+
+    .titulo {
+        font-size: 25px;
+    }
+
+    input {
+        width: 250px;
+    }
+
+    .btn-guardar-datos {
+        width: 250px;
+    }
+}
+
+@media screen and (min-width : 300px) and (max-width : 324px) {
+    nav {
+        height: 30px;
+    }
+
+    .usuario {
+        font-size: 12px;
+        margin-top: 8.5px;
+        margin-left: 20px;
+    }
+
+    .ajustes {
+        font-size: 12px;
+        margin-top: 8.5px;
+    }
+
+    .contenedor-input-datos {
+        margin-top: -25px;
+    }
+
+    form {
+        margin-top: 100px;
+    }
+
+    .titulo {
+        font-size: 25px;
+    }
+
+    input {
+        width: 250px;
+    }
+    
+    .btn-guardar-datos {
+        width: 250px;
+    }
+}

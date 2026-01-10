@@ -1,0 +1,253 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+nav {
+    width: 100%;
+    height: 50px;
+    background-color: #008b8b;
+    display: flex;
+    justify-content: center;
+    top: 0;
+}
+
+.contenedor-bienvenido {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: start;
+}
+
+.contenedor-ajustes {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: end;
+}
+
+.usuario {
+    margin-left: 50px;
+    margin-top: 12.5px;
+    font-family: sans-serif;
+}
+
+.ajustes {
+    margin-right: 10px;
+    margin-top: 12.5px;
+    font-family: sans-serif;
+    text-decoration: none;
+    cursor: pointer;
+    color: #000;
+}
+
+.ajustes:hover {
+    color: #800080;
+}
+
+.contenedor-datos {
+    width: 350px;
+    height: 350px;
+    background-color: #008b8b;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 10px;
+    overflow: auto;
+}
+
+.nombre, .correo, .contraseña {
+    font-size: 25px;
+    font-family: sans-serif;
+    color: #fff;
+    margin-left: 10px;
+    margin-top: 20px;
+}
+
+.btn-editar {
+    width: 330px;
+    height: 25px;
+    margin-left: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    background-color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn-editar:hover {
+    background-color: #f0f0f0;
+}
+
+.btn-eliminar {
+    width: 330px;
+    height: 25px;
+    margin-left: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    background-color: #ff0000;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+}
+
+.btn-eliminar:hover {
+     background-color: #ff0022;
+}
+
+.btn-cerrar-sesion {
+    width: 330px;
+    height: 25px;
+    margin-left: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    background-color: #ffa500;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+}
+
+.btn-cerrar-sesion:hover {
+    background-color: #ffa522;
+}
+
+@media screen and (min-width : 600px) and (max-width : 700px) {
+    .contenedor-input-datos {
+        margin-top: -25px;
+    }
+
+    .usuario {
+        font-size: 22.5px;
+        margin-top: 15px;
+    }
+
+    .ajustes {
+        font-size: 22.5px;
+        margin-top: 15px;
+    }
+
+    .contenedor-datos {
+        margin-top: 50px;
+    }
+}
+
+@media screen and (min-width : 504px) and (max-width : 599px) {
+    .usuario {
+        font-size: 20px;
+        margin-top: 15px;
+        margin-left: 20px;
+    }
+
+    .ajustes {
+        font-size: 20px;
+        margin-top: 15px;
+    }
+
+    .contenedor-datos {
+        margin-top: 50px;
+    }
+}
+
+@media screen and (min-width : 450px) and (max-width : 503px) {
+    nav {
+        height: 40px;
+    }
+
+    .usuario {
+        font-size: 17.5px;
+        margin-top: 12px;
+        margin-left: 25px;
+    }
+
+    .ajustes {
+        font-size: 17.5px;
+        margin-top: 12px;
+    }
+
+    .contenedor-datos {
+        margin-top: 50px;
+    }
+}
+
+@media screen and (min-width : 400px) and (max-width : 449px) {
+    nav {
+        height: 35px;
+    }
+
+    .usuario {
+        font-size: 15px;
+        margin-top: 10px;
+        margin-left: 25px;
+    }
+
+    .ajustes {
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    .contenedor-datos {
+        margin-top: 50px;
+    }
+}
+
+@media screen and (min-width : 325px) and (max-width : 399px) {
+    nav {
+        height: 30px;
+    }
+
+    .usuario {
+        font-size: 12.5px;
+        margin-top: 8.5px;
+        margin-left: 20px;
+    }
+
+    .ajustes {
+        font-size: 12.5px;
+        margin-top: 8.5px;
+    }
+
+    .contenedor-datos {
+        margin-top: 25px;
+        width: 275px;
+        height: 310px;
+    }
+
+    .nombre, .correo, .contraseña {
+        font-size: 20px;
+    }
+
+    .btn-editar, .btn-cerrar-sesion, .btn-eliminar {
+        width: 255px;
+    }
+}
+
+@media screen and (min-width : 300px) and (max-width : 324px) {
+    nav {
+        height: 30px;
+    }
+    
+    .usuario {
+        font-size: 12px;
+        margin-top: 8.5px;
+        margin-left: 20px;
+    }
+
+    .ajustes {
+        font-size: 12px;
+        margin-top: 8.5px;
+    }
+
+    .contenedor-datos {
+        margin-top: 25px;
+        width: 275px;
+        height: 310px;
+    }
+
+    .nombre, .correo, .contraseña {
+        font-size: 20px;
+    }
+    
+    .btn-editar, .btn-cerrar-sesion, .btn-eliminar {
+        width: 255px;
+    }
+}
